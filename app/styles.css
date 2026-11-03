@@ -39,7 +39,7 @@ body:has(> .p1-app-shell) {
 }
 
 :root {
-  --p1-accent: oklch(0.2178 0 0);
+  --p1-accent: #8a5a3b;
 }
 
 @theme inline {

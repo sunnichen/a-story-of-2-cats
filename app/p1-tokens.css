@@ -16,30 +16,30 @@
 :root {
   /* Surfaces and ink */
   --p1-surface-default: var(--pds-color-surface-default, oklch(1 0 0));
-  --p1-surface-subtle: var(--pds-color-surface-default-secondary, oklch(0.9851 0 0));
+  --p1-surface-subtle: #f4f1ec;
   --p1-surface-inverse: var(--pds-color-surface-reverse, oklch(0.2046 0 0));
   --p1-fg-default: var(--pds-color-foreground-default, oklch(0.2046 0 0));
-  --p1-fg-muted: var(--pds-color-foreground-default-secondary, oklch(0.5103 0 0));
+  --p1-fg-muted: #6b6866;
   --p1-fg-inverse: var(--pds-color-foreground-reverse, oklch(1 0 0));
   --p1-border: var(--pds-color-border-default, oklch(0.9401 0 0));
   --p1-border-strong: var(--pds-color-border-default-secondary, oklch(0.8853 0 0));
 
   /* Dark surface — neutral near-black (the "dark" tone) */
-  --p1-surface-dark: oklch(0.17 0 0);
+  --p1-surface-dark: #2b2a2a;
 
 
   /* Accent — the tone every "branded" block variant resolves to. Grayscale by
      default; CTAs use the yellow --p1-cta-* tokens below instead. */
-  --p1-accent: var(--pds-color-button-primary-background-default, oklch(0.2178 0 0));
-  --p1-accent-hover: var(--pds-color-button-primary-background-active, oklch(0.37 0 0));
+  --p1-accent: #8a5a3b;
+  --p1-accent-hover: #6f4529;
 
   /* Neutral highlight — eyebrows and numbers on dark, rules, badges and marks. */
-  --p1-highlight: oklch(0.72 0 0);
+  --p1-highlight: #a3b04a;
 
   /* Call-to-action buttons — the PDS 2 brand (yellow) button. */
-  --p1-cta-bg: var(--pds-color-button-brand-background-default, oklch(0.8622 0.1681 88.31));
-  --p1-cta-bg-hover: var(--pds-color-button-brand-background-hover, oklch(0.8018 0.1553 87.86));
-  --p1-cta-fg: var(--pds-color-button-brand-foreground, oklch(0.2178 0 0));
+  --p1-cta-bg: #e3a72f;
+  --p1-cta-bg-hover: #cc9322;
+  --p1-cta-fg: #2a1c10;
   --p1-on-accent: var(--pds-color-foreground-reverse, oklch(1 0 0));
 
   /* Status */
