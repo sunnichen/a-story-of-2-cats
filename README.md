@@ -30,7 +30,7 @@ Scaffolded with [`@pantheon-systems/create-p1-starter-kit`](https://www.npmjs.co
    npm run dev
    ```
 
-3. Open http://localhost:3000 for the site, or http://localhost:3000/p1 for the page dashboard.
+3. Open http://localhost:3000 for the site. Pages are edited in the hosted P1 editor; `/p1` on this Site only serves the editor frame. Safari only shows local Sites in the P1 editor over https, so use `npm run dev:https` there.
 
    Additional step-by-step details are in the [P1 developer guide](https://live-p1-docs.pantheonsite.io/dev-guide/dev-guide-getting-started).
 
@@ -55,9 +55,8 @@ app/
     layout.tsx                  # Site root layout: <html lang> is the page's language
   p1/
     layout.tsx                  # Editor root layout
-    (editor)/[[...p1]]/         # Dashboard at /p1, editor at /p1/<path>
+    (editor)/                   # Hosted P1 editor route (layout + editor.tsx); the P1 editor frames /p1
     api/[...p1]/route.ts        # API handler for page data
-    auth/[...action]/route.ts   # Login / logout callbacks
 components/html-shell.tsx       # <html> and <body> shared by both root layouts
 components/locale-suggestion.tsx  # Offers a page in the visitor's saved language
 components/puck/                # Block definitions (Heading, Paragraph, Image, …)
